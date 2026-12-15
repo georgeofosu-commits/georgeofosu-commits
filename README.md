@@ -43,10 +43,10 @@ My goal is to design, deploy, automate, secure and maintain reliable enterprise 
 ### CompTIA Certifications
 
 <p align="center">
-  <img src="assets/certifications/securityx.png" alt="CompTIA SecurityX (formerly CASP+)" width="130" />
-  <img src="assets/certifications/pentest-plus.png" alt="CompTIA PenTest+" width="130" />
-  <img src="assets/certifications/cysa-plus.png" alt="CompTIA CySA+" width="130" />
   <img src="assets/certifications/security-plus.png" alt="CompTIA Security+" width="130" />
+  <img src="assets/certifications/cysa-plus.png" alt="CompTIA CySA+" width="130" />
+  <img src="assets/certifications/pentest-plus.png" alt="CompTIA PenTest+" width="130" />
+  <img src="assets/certifications/securityx.png" alt="CompTIA SecurityX (formerly CASP+)" width="130" />
 </p>
 
 ### CompTIA Stackable Certifications
